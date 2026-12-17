@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Login | HomeService</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg custom-navbar">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            🏘️ Home<span>Service</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end"
+            id="navbarSupportedContent">
+
+            <ul class="navbar-nav align-items-lg-center gap-lg-2">
+
+                <li class="nav-item">
+                    <a class="nav-link sidetopic" href="index.html">HOME</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link sidetopic" href="service.html">SERVICE</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link sidetopic" href="booking.html">MY BOOKINGS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link sidetopic" href="contact.html">CONTACT</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link login-btn active" href="login.html" id="loginstatus">
+                        LOG IN
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <button class="btn admin-btn" id="customer"
+                        onclick="customerdetails()">
+                        ADMIN USE
+                    </button>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- LOGIN SECTION -->
+
+<section class="login-section">
+
+    <div class="container">
+
+        <div class="row justify-content-center align-items-center">
+
+            <!-- LEFT CONTENT -->
+
+            <div class="col-lg-5 login-info" >
+
+                <span class="login-tag">WELCOME TO HOMESERVICE</span>
+
+                <h1>
+                    Your Home,<br>
+                    Your Comfort,<br>
+                    <span>Our Priority!</span>
+                </h1>
+
+                <p>
+                    Create your account and experience
+                    professional home services at your doorstep.
+                </p>
+
+                <div class="login-benefit">
+                    <span>✓</span> Trusted Professionals
+                </div>
+
+                <div class="login-benefit">
+                    <span>✓</span> Easy Online Booking
+                </div>
+
+                <div class="login-benefit">
+                    <span>✓</span> Reliable Home Services
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT LOGIN FORM -->
+
+            <div class="col-lg-5">
+
+                <div class="login-card">
+
+                    <div class="login-heading">
+
+                        <div class="login-icon" >🏠</div>
+
+                        <h3>Welcome Back!</h3>
+
+                        <p>Register your account to get started</p>
+
+                    </div>
+
+
+                    <div  id="display">
+
+                        <div class="login-field">
+
+                            <label>Full Name</label>
+
+                            <input type="text" id="name"
+                                placeholder="Enter your name">
+
+                            <p class="text-danger" id="nameerror"></p>
+
+                        </div>
+
+
+                        <div class="login-field">
+
+                            <label>Age</label>
+
+                            <input type="number" id="age"
+                                placeholder="Enter your age">
+
+                            <p class="text-danger" id="ageerror"></p>
+
+                        </div>
+
+
+                        <div class="login-field">
+
+                            <label>Email Address</label>
+
+                            <input type="email" id="email"
+                                placeholder="Enter your email">
+
+                            <p class="text-danger" id="emailerror"></p>
+
+                        </div>
+
+
+                        <div class="login-field">
+
+                            <label>Password</label>
+
+                            <input type="password" id="password"
+                                placeholder="Enter your password">
+
+                            <p class="text-danger" id="passworderror"></p>
+
+                        </div>
+
+
+                        <div class="login-actions">
+
+                            <button class="register-btn"
+                                onclick="loginsubmit()">
+                                CREATE ACCOUNT →
+                            </button>
+
+                            <button class="signin-btn"
+                                onclick="login()">
+                                LOG IN
+                            </button>
+
+                            <button class="logout-btn"
+                                onclick="logout()">
+                                LOG OUT
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="main-footer">
+
+    <div class="container text-center">
+
+        <h4>🏘️ HomeService</h4>
+
+        <p>
+            Making your home maintenance simple and easy.
+        </p>
+
+        <p>📧 homeservice@gmail.com</p>
+
+        <hr>
+
+        <p class="copyright">
+            © 2026 HomeService. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="main.js"></script>
+
+</body>
+</html>

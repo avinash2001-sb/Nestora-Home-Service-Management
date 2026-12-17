@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Bookings | HomeService</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg custom-navbar">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            🏘️ Home<span>Service</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end"
+            id="navbarSupportedContent">
+
+            <ul class="navbar-nav align-items-lg-center gap-lg-2">
+
+                <li class="nav-item">
+                    <a class="nav-link sidetopic" href="index.html">HOME</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link sidetopic" href="service.html">SERVICE</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link sidetopic active" href="booking.html">MY BOOKINGS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link sidetopic" href="contact.html">CONTACT</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link login-btn" href="login.html" id="loginstatus">
+                        LOG IN
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <button class="btn admin-btn" id="customer"
+                        onclick="customerdetails()">
+                        ADMIN USE
+                    </button>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+    <!-- PAGE HEADER -->
+
+    <section class="booking-banner">
+
+        <div class="container text-center">
+
+            <span class="booking-tag">YOUR SERVICE HISTORY</span>
+
+            <h1>My Bookings</h1>
+
+            <p>
+                Manage and view all your home service bookings in one place.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOKING CATEGORIES -->
+
+    <section class="booking-category-section">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <h2 class="section-heading">Choose Your Service</h2>
+
+                <p class="section-subtitle">
+                    Select a category to view its bookings.
+                </p>
+
+            </div>
+
+
+            <div class="row g-4 justify-content-center">
+
+
+                <!-- PLUMBING -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="booking-category-card">
+
+                        <div class="booking-image-box">
+
+                            <img src="images/plumblingservice.jpg" alt="Plumbing Service">
+
+                            <span class="booking-icon">🔧</span>
+
+                        </div>
+
+                        <div class="booking-card-content">
+
+                            <span class="category-label">CATEGORY 01</span>
+
+                            <h4>Plumbing Service</h4>
+
+                            <p>
+                                View your plumbing service booking details and history.
+                            </p>
+
+                            <a href="#plumbingbooking"><button class="booking-view-btn" onclick="plumbingbtn()">
+                                View Bookings →
+                            </button></a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CLEANING -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="booking-category-card">
+
+                        <div class="booking-image-box">
+
+                            <img src="images/homecleaning.jpg" alt="Home Cleaning">
+
+                            <span class="booking-icon">🧹</span>
+
+                        </div>
+
+                        <div class="booking-card-content">
+
+                            <span class="category-label">CATEGORY 02</span>
+
+                            <h4>Home Cleaning</h4>
+
+                            <p>
+                                Check your home cleaning bookings and service details.
+                            </p>
+
+                            <a href="#plumbingbooking"><button class="booking-view-btn" onclick="cleaningbtn()">
+                                View Bookings →
+                            </button></a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ELECTRICAL -->
+
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="booking-category-card">
+
+                        <div class="booking-image-box">
+
+                            <img src="images/homeelectric.jpg" alt="Electrical Service">
+
+                            <span class="booking-icon">⚡</span>
+
+                        </div>
+
+                        <div class="booking-card-content">
+
+                            <span class="category-label">CATEGORY 03</span>
+
+                            <h4>Electrical Service</h4>
+
+                            <p>
+                                View your electrical repair and maintenance bookings.
+                            </p>
+
+                            <a href="#plumbingbooking"><button class="booking-view-btn" onclick="electricbtn()">
+                                View Bookings →
+                            </button></a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOKING DETAILS -->
+
+    <section class="booking-details-section">
+
+        <div class="container">
+
+            <div id="plumbingbooking"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="main-footer">
+
+        <div class="container text-center">
+
+            <h4>🏘️ HomeService</h4>
+
+            <p>Making your home maintenance simple and easy.</p>
+
+            <p>Email: homeservice@gmail.com</p>
+
+            <hr>
+
+            <p class="mb-0">
+                © 2026 HomeService. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- SCRIPTS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="main.js"></script>
+
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+</body>
+
+</html>

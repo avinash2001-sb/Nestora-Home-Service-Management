@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Services | HomeService</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href=".css">
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg custom-navbar">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            🏘️ Home<span>Service</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end"
+            id="navbarSupportedContent">
+
+            <ul class="navbar-nav align-items-lg-center gap-lg-2">
+
+                <li class="nav-item">
+                    <a class="nav-link sidetopic" href="index.html">HOME</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link sidetopic active" href="service.html">SERVICE</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link sidetopic" href="booking.html">MY BOOKINGS</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link sidetopic" href="contact.html">CONTACT</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link login-btn" href="login.html" id="loginstatus">
+                        LOG IN
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <button class="btn admin-btn" id="customer"
+                        onclick="customerdetails()">
+                        ADMIN USE
+                    </button>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- SERVICE HERO -->
+
+<section class="service-banner">
+
+    <div class="container text-center">
+
+        <span class="service-tag">
+            ✨ PROFESSIONAL HOME SOLUTIONS
+        </span>
+
+        <h1>
+            Services Designed For <span>Your Home</span>
+        </h1>
+
+        <p>
+            From everyday maintenance to essential repairs,
+            we bring trusted professionals right to your doorstep.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="services-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>OUR SERVICES</span>
+
+            <h2>Explore Our Services</h2>
+
+            <p>
+                Choose the right service and let our experts
+                take care of your home.
+            </p>
+
+        </div>
+
+        <div class="row g-4 justify-content-center" >
+
+
+            <!-- PLUMBING -->
+
+            <div class="col-lg-4 col-md-6" id="">
+
+                <div class="card service-card">
+
+                    <div class="service-image">
+
+                        <img
+                        src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=700"
+                        alt="Plumbing Service">
+
+                        <span class="service-number">01</span>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <div class="service-icon">🔧</div>
+
+                        <h4>Plumbing Service</h4>
+
+                        <p>
+                            Professional plumbing solutions for tap fixing and water leakage.
+                        </p>
+
+                        <ul>
+                            <li>✓ Pipe Installation</li>
+                            <li>✓ Tap & Bathroom Repairs</li>
+                            <li>✓ Water Leakage Fixing</li>
+                        </ul>
+
+                        <a href="#services"><button class="service-btn"
+                            onclick="booknow(1)">
+
+                            Book Now <span>→</span>
+
+                        </button></a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CLEANING -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card service-card">
+
+                    <div class="service-image">
+
+                        <img
+                        src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=700"
+                        alt="Home Cleaning">
+
+                        <span class="service-number">02</span>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <div class="service-icon">🧹</div>
+
+                        <h4>Home Cleaning</h4>
+
+                        <p>
+                            Keep your home fresh and spotless
+                            with our professional cleaning services.
+                        </p>
+
+                        <ul>
+                            <li>✓ Deep Home Cleaning</li>
+                            <li>✓ Kitchen Cleaning</li>
+                            <li>✓ Bathroom Cleaning</li>
+                        </ul>
+
+                        <a href="#services"><button class="service-btn"
+                            onclick="booknow(2)">
+
+                            Book Now <span>→</span>
+
+                        </button></a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ELECTRICAL -->
+
+            <div class="col-lg-4 col-md-6">
+
+                <div class="card service-card">
+
+                    <div class="service-image">
+
+                        <img
+                        src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=700"
+                        alt="Electrical Service">
+
+                        <span class="service-number">03</span>
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <div class="service-icon">⚡</div>
+
+                        <h4>Electrical Service</h4>
+
+                        <p>
+                            Safe and reliable electrical maintenance
+                            and installation for your home.
+                        </p>
+
+                        <ul>
+                            <li>✓ Wiring & Repairs</li>
+                            <li>✓ Fan Installation</li>
+                            <li>✓ Switch & Light Repairs</li>
+                        </ul>
+
+                        <a href="#services"><button class="service-btn"
+                            onclick="booknow(3)"><
+
+                            Book Now <span>→</span>
+
+                        </button></a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+        <div id="services" class="mt-5 container"></div>
+
+    </div>
+
+</section>
+
+
+<!-- BOTTOM CTA -->
+
+<section class="service-cta">
+
+    <div class="container text-center">
+
+        <h2>Need Help With Your Home?</h2>
+
+        <p>
+            Book your preferred service today and experience
+            hassle-free home maintenance.
+        </p>
+
+        <a href="contact.html" class="cta-button">
+            Contact Us →
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="main-footer">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-md-6">
+
+                <h4>🏘️ HomeService</h4>
+
+                <p>
+                    Making your home maintenance simple,
+                    comfortable and stress-free.
+                </p>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <h5>Quick Links</h5>
+
+                <a href="index.html">Home</a>
+                <a href="service.html">Services</a>
+                <a href="booking.html">My Bookings</a>
+
+            </div>
+
+            <div class="col-md-3">
+
+                <h5>Contact Us</h5>
+
+                <p>📧 homeservice@gmail.com</p>
+                <p>📞 +91 98765 43210</p>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+            © 2026 HomeService. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="main.js"></script>
+
+
+<!-- SCROLL ANIMATION -->
+
+<script>
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if(entry.isIntersecting){
+
+            entry.target.classList.add("show");
+
+        }
+
+    });
+
+}, {
+
+    threshold: 0.15
+
+});
+
+
+document.querySelectorAll(
+    ".service-card, .section-heading, .service-cta"
+).forEach(element => {
+
+    element.classList.add("reveal");
+
+    observer.observe(element);
+
+});
+
+</script>
+
+</body>
+
+</html>
